@@ -1,0 +1,27 @@
+package com.tests;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.Test;
+
+import com.pages.LoginPage;
+
+public class LoginTest {
+	
+	@Test
+	public void verifylogin() throws InterruptedException {
+		WebDriver driver = new ChromeDriver();
+		driver.manage().window().maximize();
+		driver.get("https://opensource-demo.orangehrmlive.com/index.php/auth/login");
+		
+		Thread.sleep(3000);
+		
+		LoginPage lp = new LoginPage(driver);
+		lp.enterUsername("Admin");
+		lp.enterPassword("admin123");
+		lp.clickLogin();
+		
+		Thread.sleep(3000);
+		
+	}
+}

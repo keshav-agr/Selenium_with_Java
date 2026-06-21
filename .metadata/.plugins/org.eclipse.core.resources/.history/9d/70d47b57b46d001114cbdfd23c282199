@@ -1,0 +1,37 @@
+package com.tests;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.Test;
+
+import com.pages.RegisterPage;
+import com.utils.ExcelUtils;
+
+public class RegisterTest {
+
+    @Test
+    public void registrationTest() {
+
+        WebDriver driver = new ChromeDriver();
+
+        driver.manage().window().maximize();
+
+        driver.get("https://www.login.hiox.com/register?referrer=easycalculation.com");
+
+        RegisterPage page = new RegisterPage(driver);
+
+        String name = ExcelUtils.getData(1, 0);
+        String email = ExcelUtils.getData(1, 1);
+        String password = ExcelUtils.getData(1, 2);
+        String confirmPassword = ExcelUtils.getData(1, 3);
+
+        page.enterDisplayName(name);
+        page.enterEmail(email);
+        page.enterPassword(password);
+        page.enterConfirmPassword(confirmPassword);
+
+        System.out.println("Data entered successfully");
+
+        driver.quit();
+    }
+}

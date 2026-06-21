@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM
+"https://testng.org/testng-1.0.dtd">
+
+<suite name="HollandBarrettSuite">
+
+    <test name="Regression">
+
+        <classes>
+
+            <class name="com.tests.LoginTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>

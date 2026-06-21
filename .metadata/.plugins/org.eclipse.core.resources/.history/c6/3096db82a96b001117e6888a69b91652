@@ -1,0 +1,20 @@
+package com.test;
+
+public class SpiceJetTest {
+	
+	WebDriver driver;
+	
+    @Parameters("browser")
+    @BeforeMethod
+    public void setup(String browser) {
+
+        if (browser.equalsIgnoreCase("chrome")) {
+            WebDriverManager.chromedriver().setup();
+            driver = new ChromeDriver();
+        } 
+        else if (browser.equalsIgnoreCase("edge")) {
+            WebDriverManager.edgedriver().setup();
+            driver = new EdgeDriver();
+        }
+
+}

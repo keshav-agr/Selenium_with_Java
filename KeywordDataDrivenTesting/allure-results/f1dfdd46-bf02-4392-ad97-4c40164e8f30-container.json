@@ -1,0 +1,1 @@
+{"uuid":"f1dfdd46-bf02-4392-ad97-4c40164e8f30","name":"registerUser","children":["9cd36ed5-e9e5-4f5d-8a28-a8e1a7b381eb"],"befores":[{"name":"getData","status":"passed","stage":"finished","steps":[],"attachments":[],"parameters":[],"start":1782077543049,"stop":1782077544979}],"afters":[],"start":1782077543035,"stop":1782077545621}

@@ -1,0 +1,10 @@
+package com.assignment.selenium;
+
+public class LinkCountTest {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

@@ -1,0 +1,23 @@
+package com.assignment.selenium;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.edge.EdgeDriver;
+
+public class EasyCalculationTest {
+
+	public static void main(String[] args) {
+		//Launching Edge Browser
+		WebDriver driver = new EdgeDriver();
+		//Opening URL
+		driver.get("https://www.easycalculation.com/");
+		driver.manage().window().maximize();
+		
+		//Enter "Bangalore" in search box using Name locator
+		driver.findElement(By.name("q")).sendKeys("Bangalore");
+		
+		//Click Search btn using Xpath
+		driver.findElement(By.xpath("//button[@class='search_button']"));
+	}
+
+}

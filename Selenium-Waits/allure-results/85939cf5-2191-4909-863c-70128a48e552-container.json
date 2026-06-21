@@ -1,0 +1,1 @@
+{"uuid":"85939cf5-2191-4909-863c-70128a48e552","name":"com.test.SpiceJetTest.setup","children":["1f2dc647-b81a-44f4-bb1e-95eb2e428309"],"description":"","befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1781853164462,"stop":1781853176214}],"afters":[],"start":1781853164462,"stop":1781853176215}

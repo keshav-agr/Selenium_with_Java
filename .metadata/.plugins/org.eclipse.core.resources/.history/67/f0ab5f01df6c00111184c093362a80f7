@@ -1,0 +1,44 @@
+package com.RadioButtonCheckBoxTest;
+
+import java.util.List;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.edge.EdgeDriver;
+import org.testng.annotations.Parameters;
+import org.testng.annotations.Test;
+
+public class RadioButtonCheckBoxTest 
+{
+	WebDriver driver;
+	@Parameters("browser")
+	@Test
+    public void checkboxRadioTest() throws InterruptedException 
+	{	
+	   //Launch Browser
+		WebDriver driver = new EdgeDriver();
+		driver.manage().window().maximize();
+		driver.get("\"D:\\Assignments\\CheckBoxsRadioButtons\\RadioButtons.html\"");
+		Thread.sleep(3000);
+
+        //Checkbox count
+        List<WebElement> checkboxes = driver.findElements(By.xpath("/html/body/input[1]"));
+        System.out.println("Total Checkboxes: " + checkboxes.size());
+
+        //Select each checkbox one by one
+        for (WebElement checkbox : checkboxes) {
+        	checkbox.click();
+        	Thread.sleep(1000);
+        }
+        //Radio Button count
+        List<WebElement> radios = driver.findElements(By.xpath("/html/body/input[1]"));
+        System.out.println("Radio Count = " + radios.size());
+        
+        for(WebElement rb : radios) {
+        	rb.click();
+        	Thread.sleep(1000);
+        }
+		driver.quit();
+	}
+}

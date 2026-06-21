@@ -1,0 +1,29 @@
+package com.utils;
+
+import java.io.FileInputStream;
+
+import org.apache.poi.xssf.usermodel.XSSFSheet;
+import org.apache.poi.xssf.usermodel.XSSFWorkbook;
+
+public class ExcelUtils 
+{
+	public static String getData(int row, int col) 
+	{
+		String value = "";
+		try 
+		{
+			FileInputStream fis = new FileInputStream("src/test/resources/UserDetails.xlsx");
+
+			XSSFWorkbook workbook = new XSSFWorkbook(fis);
+
+			XSSFSheet sheet = workbook.getSheetAt(0);
+			value = sheet.getRow(row).getCell(col).getStringCellValue();
+
+			workbook.close();
+		} catch (Exception e) 
+		{
+			e.printStackTrace();
+		}
+		return value;
+	}
+}

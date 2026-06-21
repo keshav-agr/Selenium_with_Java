@@ -1,0 +1,26 @@
+package com.RadioButtonCheckBoxTest;
+
+import org.openqa.selenium.WebDriver;
+import org.testng.annotations.Parameters;
+import org.testng.annotations.Test;
+
+public class RadioButtonCheckBoxTest {
+	WebDriver driver;
+	
+	@Parameters("browser")
+	@Test
+
+	public void validateCheckBoxAndRadioButton(String browser) throws InterruptedException {
+		//Launch browser
+		if (browser.equalsIgnoreCase("chrome")) {
+			WebDriverManager.chromedriver().setUp();
+			driver.manage().window().maximize();
+		}
+		//OpenLocal HTML Page
+		driver.get("url");
+		
+		//Locate 
+		
+	}
+
+}
